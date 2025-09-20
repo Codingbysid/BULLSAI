@@ -1,0 +1,23 @@
+{
+  "name": "Siddharth Gupta",
+  "clientId": "5ff93ebba86641bb8c2423a6ea7adf83",
+  "clientAuthType": "Confidential Client Application - Machine Authorization",
+  "owners": [
+    "BABSON_EDU-2020796"
+  ],
+  "jwk": {
+    "kty": "RSA",
+    "use": "sig",
+    "alg": "RS256",
+    "kid": "31d92d4d586e43e8b3564455069e919f",
+    "d": "Rx-QIbfepdL0PohnQKrV_zwIej6KNgIpfq4B5uFENW5u847XT7FNTqOeHKlVit09hr1_Z55QkWzvV08Rb32bHdv9SwSJsmC1LNBug0aHYoVtnlNhv0Iqm8QDFUMrQDoTVHQ6SXjSRPZ3ggYswRTH8AHofg441GOCikl2t9SUA-X2pvCy9BKzmt1Qu-T0bJVb1RxxxYnN2fa-h-9ETXNrS3mHspediY8_1c8tWldvFK-hYMbUYSfcmh9MHkga-P5GVyFfB7uwupxjmwqTArJfaZ0wYq9jDR1ac5r23Q3MuhvVvjGz39d_Mm5wDWjqRu2y1UxeQUB_L_Eyt0dL-03mdQ",
+    "n": "wkoyJPwLitpocGPwbqfgx0OuVGT9976wsaPVPc5qEupPhInEgYxnlxiKNZ_3VmikB4BxwuAbfCBnghGzLVnM1s_2V9bRn9ca8DbBMzLEdUz4Ea5psGrP3Sf99v8kIpZNY6uEfpZY0gGw5JVrQ6hiIsjkLmHhfQgm0VZTZPgR7oykPKh4Onch7N4WgeR2m6sLAkR9qhfmSyN4tRHgGIx7dKkZKLAhQhxRcBlB3_D8Mvxxpa9_dnoG_NTLrk0ygNHuz0Ig5zg2McBYXfHVo6WgJOctV7LUFQ_gQCP4aonqDWuUi9HHFXcoJSe_QDS-HyI8vrmIxiO81zjy6zUbe7axBQ",
+    "e": "AQAB",
+    "p": "7nl3UDC_xTMT2WlQq0yhuvxgsc7xpeboGCcQop47rfvoUT2rk-TDYpvgOo4z2dYR86G1eV94pxoHFb4Djclp0DRMzsls3q7V-Lmyln3GQrc0ipbOB9ZhoKtEEGemg03no8xV5ZyHMOupSNBCMJW0LF5DQs8d9zF5NVOu35A0Zvc",
+    "q": "0JF2hFIAx6PJtZu5IKAq8-imNNsJXKOm6-rEYf7vBPMa1DAg3C_fDGAddusUHfRmXgq34qReKJn0uxNhkHkekCXGrXTI2cPYZCaToTgaxy-GKREIa1mOReNqv36bjCOcZjBlaxNWhWa91KEAObA6jyexIHYqjJYynS4ToNjuvOM",
+    "dp": "WC-Mwpe0Ys0Xmv9J-H6XFBl9_GLFk48G5t-TVD9lXFpaN6ixiThAVHfF_IFXhUeXTdvPyvlWGZ0TX6PrloQT4A1nFdUAsHxA3gB1nRcXuNYc1N8dg2JwqcSLn_FkbwvhC_5lCUrP53ROHoH86BCEFyAoiU0kDKQ76U9vzHZ8GlM",
+    "dq": "nXiGXAcx8Yl3PPfzAXAMnhVUj-mkmt4wpESfu0Foo3sNEZG47aXzKPvUozl_-dHSDETZa3QgZ1U-EpTif9sCuWDcLZBUKR6V3Z_GrN2YUjVOfOkQS0TVh2zZ5vUnadplNj5qBDsYgyX8Q3K_oc6tl_Im6NRu8bBhTI1CYpoHPnM",
+    "qi": "pIjGhKkcuNDRL1NefyaUGYPRCoPik6_cEUFWf2UKIC856cfom6u8qWb0F07JC8xNv_0A2JUfu8TYvDTBD0oeuNsYKVoLXT18H7foqRaiCzeCGso_Uq8q_Sh_irV0TEEC17zQdsHucopr7dNZEXE6GNFoF6HzFocbpVGY3m9DtYU"
+  },
+  "wellKnownUri": "https://auth.factset.com/.well-known/openid-configuration"
+}

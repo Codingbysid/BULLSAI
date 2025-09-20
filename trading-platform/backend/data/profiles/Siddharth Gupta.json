@@ -1,0 +1,22 @@
+{
+  "name": "Siddharth Gupta",
+  "description": "",
+  "created_date": "2025-07-02T09:28:22.968340",
+  "last_modified": "2025-07-02T09:28:22.968351",
+  "portfolio_data": {
+    "free_cash": 10000.0,
+    "positions": [],
+    "summary": {
+      "total_invested": 0.0,
+      "total_profit": 0.0,
+      "total_portfolio_value": 10000.0,
+      "setup_date": "2025-07-02T09:28:22.968358",
+      "position_count": 0
+    }
+  },
+  "risk_tolerance": "moderate",
+  "trading_style": "balanced",
+  "investment_goals": [
+    "long_term_growth"
+  ]
+}

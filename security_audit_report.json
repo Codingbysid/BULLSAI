@@ -1,0 +1,47 @@
+{
+  "timestamp": "2025-07-10T06:08:41.624278",
+  "overall_score": 75,
+  "issues": [],
+  "warnings": [
+    {
+      "type": "missing_secret",
+      "variable": "JWT_SECRET",
+      "severity": "medium",
+      "description": "Missing JWT_SECRET"
+    },
+    {
+      "type": "missing_secret",
+      "variable": "SUPABASE_SERVICE_ROLE_KEY",
+      "severity": "medium",
+      "description": "Missing SUPABASE_SERVICE_ROLE_KEY"
+    },
+    {
+      "type": "database_permissions",
+      "severity": "medium",
+      "description": "Database file has overly permissive permissions"
+    },
+    {
+      "type": "file_permissions",
+      "file": "data/trading_assistant.db",
+      "severity": "medium",
+      "description": "File data/trading_assistant.db has overly permissive permissions"
+    },
+    {
+      "type": "cors_configuration",
+      "severity": "medium",
+      "description": "CORS allows all origins (*)"
+    }
+  ],
+  "recommendations": [
+    {
+      "type": "https_enforcement",
+      "severity": "high",
+      "description": "Enable HTTPS in production"
+    },
+    {
+      "type": "security_improvement",
+      "severity": "medium",
+      "description": "Security improvements recommended"
+    }
+  ]
+}

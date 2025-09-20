@@ -1,0 +1,258 @@
+# Cursor Rules for Stock_Pecker AI Trading Platform
+
+## Project Structure Understanding
+- Root: Main project directory with deployment configs
+- Python_RL/: Core AI system with models, pipelines, and trading logic
+- trading-platform/: Web application (backend Flask + frontend Next.js)
+- utils/: Shared utilities for security, logging, data management
+- data/: Portfolio data, user profiles, recommendations
+- Datasets/: Historical stock data files
+- monitoring/: Prometheus, Grafana configs
+- kubernetes/: Production deployment manifests
+- terraform/: Infrastructure as code
+
+## Code Style & Patterns
+
+### Python Files
+- Use type hints for all function parameters and returns
+- Follow PEP 8 with 4-space indentation
+- Use async/await for I/O operations
+- Implement comprehensive error handling with try/catch
+- Add docstrings for all classes and functions
+- Use dataclasses for configuration objects
+
+### TypeScript/React Files
+- Use TypeScript strict mode
+- Implement proper error boundaries
+- Use React hooks for state management
+- Follow component composition patterns
+- Implement proper loading states
+
+### API Development
+- Use Flask for backend APIs
+- Implement proper HTTP status codes
+- Add request/response validation
+- Use middleware for authentication and rate limiting
+- Implement proper CORS handling
+
+## AI Model Development Rules
+
+### Model Architecture
+- All models inherit from base classes in models/
+- Implement ensemble methods for better accuracy
+- Use proper feature engineering pipelines
+- Implement model versioning and persistence
+- Add comprehensive model evaluation metrics
+
+### Data Pipeline Rules
+- Use async data fetching for external APIs
+- Implement proper caching strategies
+- Add data quality validation
+- Handle API rate limits gracefully
+- Provide fallback data sources
+
+## Security Implementation
+
+### Input Validation
+- Validate all user inputs using SecurityConfig patterns
+- Sanitize data before processing
+- Implement rate limiting per user/IP
+- Add suspicious activity detection
+- Validate AI responses for hallucinations
+
+### API Security
+- Use environment variables for sensitive data
+- Implement proper authentication/authorization
+- Add API key rotation mechanisms
+- Use HTTPS in production
+- Implement proper session management
+
+## Testing Strategy
+
+### Unit Tests
+- Test all model components individually
+- Mock external API calls
+- Test error handling scenarios
+- Validate data transformations
+- Test security validations
+
+### Integration Tests
+- Test API endpoints end-to-end
+- Test model ensemble interactions
+- Test data pipeline flows
+- Test authentication flows
+- Test rate limiting
+
+## Deployment & Configuration
+
+### Environment Management
+- Use .env files for local development
+- Use environment variables in production
+- Implement configuration validation
+- Use different configs for dev/staging/prod
+- Secure sensitive configuration data
+
+### Docker & Kubernetes
+- Use multi-stage Docker builds
+- Implement health checks
+- Configure resource limits
+- Use secrets for sensitive data
+- Implement proper logging
+
+## Performance Optimization
+
+### Caching Strategy
+- Use Redis for session and data caching
+- Implement model prediction caching
+- Cache API responses appropriately
+- Use CDN for static assets
+- Implement database query optimization
+
+### Monitoring & Observability
+- Add comprehensive logging
+- Implement metrics collection
+- Set up alerting for critical issues
+- Monitor model performance
+- Track API response times
+
+## Code Review Guidelines
+
+### Before Committing
+- Run all tests locally
+- Check for security vulnerabilities
+- Validate configuration changes
+- Test API endpoints
+- Review model performance
+
+### Code Quality
+- Ensure proper error handling
+- Validate input/output types
+- Check for memory leaks
+- Review async/await usage
+- Validate security implementations
+
+## Documentation Standards
+
+### Code Documentation
+- Add comprehensive docstrings
+- Document complex algorithms
+- Explain model architectures
+- Document API endpoints
+- Maintain README files
+
+### Architecture Documentation
+- Keep deployment guides updated
+- Document security measures
+- Maintain API documentation
+- Document model performance
+- Keep troubleshooting guides current
+
+## File Naming Conventions
+
+### Python Files
+- Use snake_case for file names
+- Use descriptive names that indicate purpose
+- Group related functionality in modules
+- Use __init__.py for package initialization
+
+### TypeScript/React Files
+- Use PascalCase for component files
+- Use camelCase for utility files
+- Use descriptive names for hooks and utilities
+- Group related components in folders
+
+## Import Organization
+
+### Python Imports
+- Standard library imports first
+- Third-party imports second
+- Local imports last
+- Use absolute imports for clarity
+- Group imports by functionality
+
+### TypeScript Imports
+- React imports first
+- Third-party library imports
+- Local component imports
+- Type imports last
+- Use named imports when possible
+
+## Error Handling Patterns
+
+### Python Error Handling
+- Use specific exception types
+- Log errors with context
+- Provide meaningful error messages
+- Implement graceful degradation
+- Use custom exception classes
+
+### TypeScript Error Handling
+- Use try-catch blocks appropriately
+- Implement error boundaries
+- Provide fallback UI states
+- Log errors to monitoring service
+- Use TypeScript strict mode
+
+## Testing Patterns
+
+### Unit Testing
+- Test one thing at a time
+- Use descriptive test names
+- Mock external dependencies
+- Test edge cases and error conditions
+- Maintain test data fixtures
+
+### Integration Testing
+- Test complete workflows
+- Use realistic test data
+- Test API contracts
+- Verify data persistence
+- Test error scenarios
+
+## Security Best Practices
+
+### Data Protection
+- Never log sensitive data
+- Use environment variables for secrets
+- Implement proper input sanitization
+- Use HTTPS for all communications
+- Implement proper session management
+
+### Access Control
+- Implement principle of least privilege
+- Use role-based access control
+- Validate all user inputs
+- Implement proper authentication
+- Monitor for suspicious activities
+
+## Performance Guidelines
+
+### Code Optimization
+- Profile code before optimizing
+- Use appropriate data structures
+- Implement caching where beneficial
+- Optimize database queries
+- Use async operations for I/O
+
+### Resource Management
+- Close resources properly
+- Implement connection pooling
+- Use memory efficiently
+- Monitor resource usage
+- Implement proper cleanup
+
+## Deployment Guidelines
+
+### Environment Setup
+- Use configuration management
+- Implement proper secrets management
+- Use environment-specific configs
+- Implement health checks
+- Set up proper logging
+
+### Monitoring Setup
+- Implement comprehensive metrics
+- Set up alerting for critical issues
+- Monitor application performance
+- Track business metrics
+- Implement proper error tracking 
